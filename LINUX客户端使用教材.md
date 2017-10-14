@@ -1,7 +1,9 @@
 第一步:安装shadowsocks-qt
 通过PPA源安装，仅支持Ubuntu 14.04或更高版本。
 
-sudo add-apt-repository ppa:hzwhuang/ss-qt5 sudo apt-get update sudo apt-get install shadowsocks-qt5
+sudo add-apt-repository ppa:hzwhuang/ss-qt5
+sudo apt-get update
+sudo apt-get install shadowsocks-qt5
 
 安装完之后 search 你的 shadowsocks 软件
 
