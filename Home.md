@@ -1,1 +1,1 @@
-Welcome to the help wiki!
+右边是各种平台的客户端软件使用教程。
